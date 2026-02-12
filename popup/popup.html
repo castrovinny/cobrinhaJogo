@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificador de Segurança Web</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Verificador de Segurança</h1>
+    </header>
+   
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Verificando segurança do site...</p>
+    </div>
+   
+    <div id="resultado" class="resultado hidden">
+      <div id="status-icon" class="status-icon"></div>
+      <div class="pontuacao-container">
+        <div id="pontuacao-valor" class="pontuacao">0</div>
+        <div class="pontuacao-label">Pontuação de Segurança</div>
+      </div>
+     
+      <div id="mensagem" class="mensagem"></div>
+     
+      <div class="detalhes-container">
+        <h2>Detalhes da Verificação</h2>
+        <ul id="detalhes-lista" class="detalhes-lista">
+          <!-- Preenchido via JavaScript -->
+        </ul>
+      </div>
+    </div>
+   
+    <div class="acoes">
+      <button id="btn-historico" class="btn">Ver Histórico</button>
+      <button id="btn-verificar" class="btn btn-primario">Verificar Novamente</button>
+    </div>
+   
+    <div id="historico-container" class="historico-container hidden">
+      <h2>Histórico de Verificações</h2>
+      <div class="historico-lista-container">
+        <ul id="historico-lista" class="historico-lista">
+          <!-- Preenchido via JavaScript -->
+        </ul>
+      </div>
+      <button id="btn-voltar" class="btn">Voltar</button>
+    </div>
+   
+    <footer>
+      <p>Desenvolvido por Alunos do Curso Técnico</p>
+    </footer>
+  </div>
+ 
+  <script src="popup.js"></script>
+</body>
+</html>
